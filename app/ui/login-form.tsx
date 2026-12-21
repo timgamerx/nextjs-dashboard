@@ -1,4 +1,10 @@
-import { lusitana } from "@/app/ui/font";
+import { lusitana } from "@/app/ui/font";> Build error occurred
+Error: Failed to collect page data for /seed
+    at ignore-listed frames {
+  type: 'Error'
+}
+ ELIFECYCLE  Command failed with exit code 1.
+Error: [BUILD_UTILS_SPAWN_1] Command "pnpm run build" exited with 1
 import {
   AtSymbolIcon,
   KeyIcon,
